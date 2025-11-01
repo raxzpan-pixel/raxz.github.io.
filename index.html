@@ -1,0 +1,21 @@
+html
+    <!DOCTYPE html>
+    <html>
+    <head>
+        <title>Web Enkripsi</title>
+    </head>
+    <body>
+        <h1>Web Enkripsi</h1>
+        <textarea id="pesan" rows="5" cols="50"></textarea><br><br>
+        <select id="algoritma">
+            <option value="caesar">Caesar Cipher</option>
+            <option value="base64">Base64</option>
+        </select><br><br>
+        <input type="text" id="kunci" placeholder="Kunci (opsional)"><br><br>
+        <button onclick="enkripsi()">Enkripsi</button>
+        <button onclick="dekripsi()">Dekripsi</button><br><br>
+        Hasil: <textarea id="hasil" rows="5" cols="50" readonly></textarea>
+
+        <script src="script.js"></script>
+    </body>
+    </html>
